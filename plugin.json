@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "internetdata",
+  "version": "1.0.0",
+  "description": "Look up any IP address, AS or domain with InternetData: where an address is, whose network it's on, whether it's a VPN, a proxy, Tor or a hosting provider, a domain's DNS records and an AS's prefixes. Browse the InternetData databases and which ones your organization holds, too.",
+  "author": {
+    "name": "InternetData",
+    "email": "support@internetdata.io",
+    "url": "https://internetdata.io"
+  },
+  "homepage": "https://docs.internetdata.io/integrations/hermes-agent",
+  "repository": "https://github.com/internetdata/hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ip lookup",
+    "ip geolocation",
+    "ip intelligence",
+    "domain intelligence",
+    "asn",
+    "vpn detection",
+    "mcp",
+    "hermes agent"
+  ]
+}
