@@ -2,6 +2,15 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.2 - 2026-12-31
+
+### Fixes
+
+- `database-files`: say what the Open databases' license asks, which is only of people who share the data itself or publish a changed copy of it ([`87107bb`](https://github.com/internetdata/hermes-plugin/commit/87107bbff8cf70bec06eecce23f82a52fd7012c9))
+- Skills: call a server that answers DNS a DNS server, and an open one only where it looks names up for anybody ([`87107bb`](https://github.com/internetdata/hermes-plugin/commit/87107bbff8cf70bec06eecce23f82a52fd7012c9))
+- Skills: say that a privacy relay can be a company's web gateway, and that a count of relays is partial where the list was cut short ([`87107bb`](https://github.com/internetdata/hermes-plugin/commit/87107bbff8cf70bec06eecce23f82a52fd7012c9))
+- Skills: ask for every row on the first call, since asking again can count against your quota again ([`87107bb`](https://github.com/internetdata/hermes-plugin/commit/87107bbff8cf70bec06eecce23f82a52fd7012c9))
+
 ## 1.0.1 - 2026-12-30
 
 ### Fixes
