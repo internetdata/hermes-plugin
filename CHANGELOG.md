@@ -2,6 +2,14 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.3 - 2026-12-31
+
+### Fixes
+
+- Skills: call a count of privacy relays partial only where flagged addresses were left out of the answer ([`8059a31`](https://github.com/internetdata/hermes-plugin/commit/8059a31bd842bb271d4eb946b9b3eb5d1d370070))
+- Skills: count relays from the rows of the first call, since asking again can count against your quota again ([`8059a31`](https://github.com/internetdata/hermes-plugin/commit/8059a31bd842bb271d4eb946b9b3eb5d1d370070))
+- Skills: say where to read whether a DNS server looks names up for anybody ([`8059a31`](https://github.com/internetdata/hermes-plugin/commit/8059a31bd842bb271d4eb946b9b3eb5d1d370070))
+
 ## 1.0.2 - 2026-12-31
 
 ### Fixes
