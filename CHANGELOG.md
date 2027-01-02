@@ -2,6 +2,12 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.4 - 2027-01-02
+
+### Fixes
+
+- `database-files`: say that whatever you publish that builds on an Open database's data, such as your own database with it merged in, keeps its license and says what you changed ([`d58a05c`](https://github.com/internetdata/hermes-plugin/commit/d58a05c8fb52c496397a5f6f01b727f15be78f85))
+
 ## 1.0.3 - 2026-12-31
 
 ### Fixes
